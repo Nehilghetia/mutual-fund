@@ -11,7 +11,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v15-appRouter";
 import ScrollToTop from "./components/ScrollToTop";
+import AIChatbot from "./components/AIChatbot";
 
 export const metadata = {
   title: "FundExplorer | Elite Mutual Fund Analysis",
@@ -24,8 +26,11 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
-        <ScrollToTop />
+        <AppRouterCacheProvider>
+          {children}
+          <AIChatbot />
+          <ScrollToTop />
+        </AppRouterCacheProvider>
       </body>
     </html>
   );

@@ -13,6 +13,7 @@
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^7.3.4",
     "@mui/material": "^7.3.4",
+    "@mui/material-nextjs": "^9.6.0",
     "axios": "^1.12.2",
     "chart.js": "^4.5.0",
     "mongoose": "^8.19.1",

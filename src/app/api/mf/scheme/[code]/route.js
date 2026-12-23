@@ -58,7 +58,7 @@ async function fetchDetailsFromAMFI(code) {
 }
 
 export async function GET(request, { params }) {
-    const { code } = params;
+    const { code } = await params;
 
     try {
         console.log(`Proxy Detail Request: ${code}`);

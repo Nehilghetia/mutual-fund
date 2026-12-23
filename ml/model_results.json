@@ -1,0 +1,187 @@
+{
+  "evaluation": {
+    "splitMethod": "Chronological 80/20",
+    "trainSamples": 768,
+    "testSamples": 192,
+    "randomForest": {
+      "accuracy": 1.0,
+      "f1Weighted": 1.0
+    },
+    "kMeans": {
+      "nClusters": 3,
+      "silhouetteScore": 0.4407
+    }
+  },
+  "funds": [
+    {
+      "schemeCode": "118834",
+      "schemeName": "Mirae Asset Large Cap Direct",
+      "category": "Large Cap",
+      "return_1y": 13.99,
+      "volatility": 13.23,
+      "expense_ratio": 0.54,
+      "sharpe_ratio": 0.6,
+      "predicted_risk": "Moderate",
+      "cluster": 1
+    },
+    {
+      "schemeCode": "118989",
+      "schemeName": "HDFC Mid-Cap Opportunities Direct",
+      "category": "Mid Cap",
+      "return_1y": 21.86,
+      "volatility": 17.58,
+      "expense_ratio": 0.78,
+      "sharpe_ratio": 0.9,
+      "predicted_risk": "High",
+      "cluster": 2
+    },
+    {
+      "schemeCode": "119598",
+      "schemeName": "ICICI Prudential Liquid Direct",
+      "category": "Debt",
+      "return_1y": 7.79,
+      "volatility": 0.5,
+      "expense_ratio": 0.21,
+      "sharpe_ratio": 3.59,
+      "predicted_risk": "Low",
+      "cluster": 0
+    },
+    {
+      "schemeCode": "120503",
+      "schemeName": "Axis Bluechip Fund Direct Growth",
+      "category": "Large Cap",
+      "return_1y": 15.31,
+      "volatility": 10.11,
+      "expense_ratio": 0.62,
+      "sharpe_ratio": 0.92,
+      "predicted_risk": "Moderate",
+      "cluster": 1
+    },
+    {
+      "schemeCode": "120716",
+      "schemeName": "UTI Nifty 50 Index Direct",
+      "category": "Index",
+      "return_1y": 16.04,
+      "volatility": 8.44,
+      "expense_ratio": 0.21,
+      "sharpe_ratio": 1.19,
+      "predicted_risk": "Moderate",
+      "cluster": 1
+    },
+    {
+      "schemeCode": "120847",
+      "schemeName": "Quant ELSS Tax Saver Direct",
+      "category": "ELSS",
+      "return_1y": 23.03,
+      "volatility": 17.74,
+      "expense_ratio": 0.76,
+      "sharpe_ratio": 0.96,
+      "predicted_risk": "High",
+      "cluster": 2
+    },
+    {
+      "schemeCode": "122639",
+      "schemeName": "Parag Parikh Flexi Cap Direct",
+      "category": "Flexi Cap",
+      "return_1y": 18.1,
+      "volatility": 14.41,
+      "expense_ratio": 0.63,
+      "sharpe_ratio": 0.84,
+      "predicted_risk": "Moderate",
+      "cluster": 1
+    },
+    {
+      "schemeCode": "125497",
+      "schemeName": "SBI Small Cap Fund Direct Growth",
+      "category": "Small Cap",
+      "return_1y": 24.55,
+      "volatility": 21.72,
+      "expense_ratio": 0.72,
+      "sharpe_ratio": 0.85,
+      "predicted_risk": "High",
+      "cluster": 2
+    }
+  ],
+  "similarityMatrix": [
+    [
+      1.0,
+      -0.2453,
+      -0.1081,
+      0.651,
+      0.196,
+      -0.3544,
+      0.3578,
+      -0.3076
+    ],
+    [
+      -0.2453,
+      1.0,
+      -0.8832,
+      -0.2365,
+      -0.8685,
+      0.9883,
+      0.8064,
+      0.9295
+    ],
+    [
+      -0.1081,
+      -0.8832,
+      1.0,
+      0.1247,
+      0.6103,
+      -0.8662,
+      -0.9357,
+      -0.875
+    ],
+    [
+      0.651,
+      -0.2365,
+      0.1247,
+      1.0,
+      0.0141,
+      -0.3522,
+      0.1969,
+      -0.5328
+    ],
+    [
+      0.196,
+      -0.8685,
+      0.6103,
+      0.0141,
+      1.0,
+      -0.808,
+      -0.6626,
+      -0.6835
+    ],
+    [
+      -0.3544,
+      0.9883,
+      -0.8662,
+      -0.3522,
+      -0.808,
+      1.0,
+      0.7382,
+      0.9571
+    ],
+    [
+      0.3578,
+      0.8064,
+      -0.9357,
+      0.1969,
+      -0.6626,
+      0.7382,
+      1.0,
+      0.6978
+    ],
+    [
+      -0.3076,
+      0.9295,
+      -0.875,
+      -0.5328,
+      -0.6835,
+      0.9571,
+      0.6978,
+      1.0
+    ]
+  ]
+}
